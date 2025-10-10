@@ -1,3 +1,4 @@
+package conceitos_iniciais;
 import java.util.Scanner;
 
 public class Exercicio6 {
