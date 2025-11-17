@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/Java-Learning.iml" filepath="$PROJECT_DIR$/Java-Learning.iml" />
+      <module fileurl="file://$PROJECT_DIR$/estruturas_repeticao_II/estruturas_repeticao_II.iml" filepath="$PROJECT_DIR$/estruturas_repeticao_II/estruturas_repeticao_II.iml" />
     </modules>
   </component>
 </project>

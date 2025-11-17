@@ -1,18 +1,12 @@
 algoritmo Exercicio1
-    real num
-    inteiro valor
-    literal nome
+    real numero
     inicio
-        escreva("Digite seu nome: ")
-        leia(nome)
+        escreva("Digite um número: ")
+        leia(numero)
 
-        se (num > 0 e num < 9){
-            escreva("Valor correto!")
+        se (numero >= 0 e numero <= 9){
+            escreva("Número correto")
         }senao se{
-            escreva("Valor incorreto!")
-        }senao{
-
+            escreva("Número incorreto")
         }
-
-        
     fim
